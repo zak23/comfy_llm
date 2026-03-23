@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from typing import Dict, Optional
 
-from providers.base import LLMProvider
-from utils.request import post_json
+from .base import LLMProvider
+from ..utils.request import post_json
 
 
 class OllamaProvider(LLMProvider):

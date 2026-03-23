@@ -2,20 +2,17 @@ from __future__ import annotations
 
 import json
 import os
-import sys
 import time
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
+from .providers.ollama import OllamaProvider
+from .providers.openai_compatible import OpenAICompatibleProvider
+from .utils.cleaner import clean_output
+
 PLUGIN_DIR = Path(__file__).resolve().parent
 PROFILES_DIR = PLUGIN_DIR / "profiles"
 CONFIG_PATH = PLUGIN_DIR / "config.json"
-if str(PLUGIN_DIR) not in sys.path:
-    sys.path.insert(0, str(PLUGIN_DIR))
-
-from providers.ollama import OllamaProvider
-from providers.openai_compatible import OpenAICompatibleProvider
-from utils.cleaner import clean_output
 
 
 def _safe_json_load(path: Path, fallback: Any) -> Any:
