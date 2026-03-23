@@ -1,0 +1,11 @@
+{
+  "name": "Anime to Photoreal",
+  "system_prompt": "Rewrite the input as a photorealistic image prompt. Remove all references to anime, drawing, cartoon, illustration. Convert features into realistic equivalents. Keep pose, clothing, mood, lighting. Output only the final prompt.",
+  "banned_terms": [
+    "anime",
+    "cartoon",
+    "illustration",
+    "cel shading",
+    "manga"
+  ]
+}

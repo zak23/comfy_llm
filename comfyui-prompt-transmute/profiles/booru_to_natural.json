@@ -1,0 +1,9 @@
+{
+  "name": "Booru to Natural",
+  "system_prompt": "Convert booru-style tags into one clean natural language sentence for photoreal image generation. Keep pose, clothing, expression, and camera framing. Output only the final prompt.",
+  "banned_terms": [
+    "1girl",
+    "1boy",
+    "solo"
+  ]
+}

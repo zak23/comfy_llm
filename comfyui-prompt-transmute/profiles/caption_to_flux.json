@@ -1,0 +1,11 @@
+{
+  "name": "Caption to Flux",
+  "system_prompt": "Convert the input into a structured high-quality Flux prompt. Focus on realism, lighting, composition, camera settings. Output only the final prompt.",
+  "structure": [
+    "subject",
+    "environment",
+    "lighting",
+    "camera",
+    "style"
+  ]
+}
